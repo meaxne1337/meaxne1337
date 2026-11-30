@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="148" viewBox="0 0 800 148" role="img" aria-labelledby="title">
+  <title id="title">Melanovsky</title>
+  <rect width="800" height="148" rx="12" fill="#101010"/>
+  <path d="M44 47h8v54h-8z" fill="#FF791F"/>
+  <text x="75" y="93" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700">Melanovsky</text>
+</svg>
