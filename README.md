@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="assets/melanovsky-wave.svg" width="100%" alt="Melanovsky">
+  <img src="assets/melanovsky-mist.svg" width="100%" alt="Melanovsky">
 </p>
 
 <p align="center"><strong>Web development · Python services · Workflow automation</strong></p>
 
 <p align="center">
-  <a href="#featured-projects"><img src="assets/portfolio.svg" width="100" height="30" alt="Portfolio"></a>
-  <a href="https://t.me/melanovsky_ceo"><img src="assets/telegram.svg" width="100" height="30" alt="Telegram · @melanovsky_ceo"></a>
-  <a href="https://kwork.ru/user/melanovsky"><img src="assets/kwork.svg" width="78" height="30" alt="Kwork · Melanovsky"></a>
+  <a href="#featured-projects"><img src="assets/portfolio-mist.svg" width="100" height="30" alt="Portfolio"></a>
+  <a href="https://t.me/melanovsky_ceo"><img src="assets/telegram-mist.svg" width="100" height="30" alt="Telegram · @melanovsky_ceo"></a>
+  <a href="https://kwork.ru/user/melanovsky"><img src="assets/kwork-mist.svg" width="78" height="30" alt="Kwork · Melanovsky"></a>
 </p>
 
 ---
@@ -18,7 +18,9 @@ I'm Ivan Melanovsky. I build web interfaces and Python services for web forms, T
 
 ## Tech Stack
 
-<img src="assets/tech-stack.svg" width="352" height="38" alt="HTML, CSS, JavaScript, Python">
+<img src="assets/tech-stack-mist.svg" width="290" height="111" alt="Python, TypeScript, JavaScript, React, Node.js, FastAPI, Docker, PostgreSQL, Git, Linux">
+
+**Used in my web projects:** HTML, CSS, JavaScript, Python.
 
 ## Featured Projects
 

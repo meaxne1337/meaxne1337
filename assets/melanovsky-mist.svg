@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="190" viewBox="0 0 800 190" role="img" aria-labelledby="title">
+  <title id="title">Melanovsky</title>
+  <defs>
+    <linearGradient id="mist" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#304D64"/>
+      <stop offset=".62" stop-color="#47677E"/>
+      <stop offset="1" stop-color="#5C7C94"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 0H800V157C661 211 555 139 411 151C264 164 155 209 0 166Z" fill="#A5BACB"/>
+  <path d="M0 0H800V145C655 187 548 125 409 138C263 152 135 187 0 157Z" fill="#7291A8"/>
+  <path d="M0 0H800V135C658 172 548 112 407 128C263 144 134 173 0 145Z" fill="url(#mist)"/>
+  <text x="400" y="93" text-anchor="middle" fill="#F1F6FA" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="-1">Melanovsky</text>
+</svg>
