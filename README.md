@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/melanovsky.svg" width="100%" alt="Melanovsky">
+  <img src="assets/melanovsky-wave.svg" width="100%" alt="Melanovsky">
 </p>
 
 <p align="center"><strong>Web development · Python services · Workflow automation</strong></p>
