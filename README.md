@@ -1,25 +1,49 @@
-<h1><img src="assets/melanovsky.svg" width="800" alt="Melanovsky"></h1>
+<p align="center">
+  <img src="assets/melanovsky.svg" width="800" alt="Melanovsky">
+</p>
+
+<p align="center"><strong>Web development · Python services · Workflow automation</strong></p>
+
+<p align="center">
+  <a href="#featured-projects"><img src="assets/portfolio.svg" width="100" height="30" alt="Portfolio"></a>
+  <a href="https://t.me/melanovsky_ceo"><img src="assets/telegram.svg" width="100" height="30" alt="Telegram · @melanovsky_ceo"></a>
+  <a href="https://kwork.ru/user/melanovsky"><img src="assets/kwork.svg" width="78" height="30" alt="Kwork · Melanovsky"></a>
+</p>
+
+---
+
+## About
 
 I'm Ivan Melanovsky. I build web interfaces and Python services for web forms, Telegram notifications, and workflow automation.
 
-## Portfolio
+## Tech Stack
 
-**LeadRadar** · Lead intake and triage  
-A case focused on organizing incoming leads for review and follow-up.
+<img src="assets/tech-stack.svg" width="352" height="38" alt="HTML, CSS, JavaScript, Python">
 
-**CRM** · Lead management  
-A case focused on tracking lead status and keeping follow-up tasks visible.
+## Featured Projects
 
-**HTTP proxy** · Load balancing prototype  
-An asynchronous HTTP proxy with round-robin and least-connections routing, upstream health checks, and rate limiting.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>LeadRadar</h3>
+      <p>A portfolio case on organizing incoming leads for review and follow-up.</p>
+      <code>Lead intake</code> <code>Triage</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>CRM</h3>
+      <p>A portfolio case on tracking lead status and keeping follow-up tasks visible.</p>
+      <code>Lead management</code> <code>Follow-up</code>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>HTTP Proxy</h3>
+      <p>An asynchronous proxy prototype with round-robin and least-connections routing, upstream health checks, and rate limiting.</p>
+      <code>HTTP</code> <code>Load balancing</code>
+    </td>
+  </tr>
+</table>
 
-## Technologies
+## GitHub Activity
 
-**Frontend:** HTML, CSS, JavaScript  
-**Backend:** Python, HTTP form handling, Telegram notifications
-
-## Contact
-
-[Telegram · @melanovsky_ceo](https://t.me/melanovsky_ceo) · [Kwork · Melanovsky](https://kwork.ru/user/melanovsky)
-
-[Public repositories](https://github.com/meaxne1337?tab=repositories) · [GitHub activity](https://github.com/meaxne1337#js-contribution-activity-description)
+[Contribution activity](https://github.com/meaxne1337#js-contribution-activity-description) · [Public repositories](https://github.com/meaxne1337?tab=repositories)

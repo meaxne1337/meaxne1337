@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="148" viewBox="0 0 800 148" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="178" viewBox="0 0 800 178" role="img" aria-labelledby="title">
   <title id="title">Melanovsky</title>
-  <rect width="800" height="148" rx="12" fill="#101010"/>
-  <path d="M44 47h8v54h-8z" fill="#FF791F"/>
-  <text x="75" y="93" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700">Melanovsky</text>
+  <rect x="1" y="1" width="798" height="176" rx="16" fill="#101010" stroke="#3D3D3D"/>
+  <path d="M25 62V25h49m701 91v37h-49" fill="none" stroke="#FF791F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="108" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="-1">Melanovsky</text>
+  <path d="M368 130h64" stroke="#FF791F" stroke-width="3" stroke-linecap="round"/>
 </svg>
