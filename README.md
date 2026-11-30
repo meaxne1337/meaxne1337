@@ -22,4 +22,4 @@ An asynchronous HTTP proxy with round-robin and least-connections routing, upstr
 
 [Telegram · @melanovsky_ceo](https://t.me/melanovsky_ceo) · [Kwork · Melanovsky](https://kwork.ru/user/melanovsky)
 
-[Public repositories](https://github.com/meaxne1337?tab=repositories) · [GitHub activity](https://github.com/meaxne1337#contributions)
+[Public repositories](https://github.com/meaxne1337?tab=repositories) · [GitHub activity](https://github.com/meaxne1337#js-contribution-activity-description)
